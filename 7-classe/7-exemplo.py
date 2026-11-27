@@ -5,10 +5,10 @@ os.system('cls')
 
 @dataclass
 class paciente:
-    nome =   str
-    idade = int
-    telefone: int
-    endereco =str
+    nome : str
+    idade : int
+    telefone : int
+    endereco : str
     
 def mostrar_dados(self):
     print(f'nome: {self.nome}')

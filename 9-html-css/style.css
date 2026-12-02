@@ -13,6 +13,23 @@ body {
     margin: 50px;
     margin-left: 50px;
     margin-right: 50px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-pagina-1 {
+    background-image: url(https://images.pexels.com/photos/7135013/pexels-photo-7135013.jpeg?cs=srgb&dl=pexels-codioful-7135013.jpg&fm=jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-pagina-2{
+    background-image: url(https://img.magnific.com/vetores-gratis/fundo-de-dia-internacional-do-gato-em-aquarela_23-2149506124.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 h1{
@@ -22,4 +39,34 @@ h1{
     margin: 50px;
     margin-left: 50px;
     margin-right: 50px;
+}
+
+p{
+    margin: 20px;
+    color: black;
+    font-family: "Gigi";
+}
+
+.paragrafo-1 {
+    color: brown;
+
+}
+
+.paragrafo-2 {
+    font-family: "Comic Sans MS";
+    color: blue;
+}
+
+a{
+    display: block;
+    color: blueviolet;
+    text-decoration: none;
+    text-align: center;
+}
+
+button{
+    display: block;
+    margin: 20px;
+    text-align: center;
+    color: rgba(165, 42, 42, 0.295);
 }

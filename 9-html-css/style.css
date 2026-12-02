@@ -1,0 +1,25 @@
+/*ZERAR CONFIGURAÇÃO DO NAVEGADOR */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Comic Sans MS";
+    font-size: 25px;
+    color: brown;
+    margin-top: 50px;
+    margin: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+h1{
+    color: rgb(185, 194, 144);
+    text-align: center;
+    margin-top: 50px;
+    margin: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+}

@@ -1,0 +1,57 @@
+/* RESET DO NAVEGADOR */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+h1 {
+    margin: 20px;
+    text-align: center;
+    font-size: 40px;
+    font-family:'Comic Sans MS';
+    color: rgb(88, 52, 4);
+}
+
+img {
+    display: flex;
+    max-width: 20%;
+    margin: 5px auto;
+}
+
+p {
+    font-family:'Comic Sans MS';
+    text-align: center;
+    font-size: 15px;
+    color:brown
+}
+
+footer {
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index {
+    background-image: url('../static/img/background2.png');
+}
+
+.body-sobre {
+    background-image: url('../static/img/background2.png');
+}
+
